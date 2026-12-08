@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weep - Simulador de Ventas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Weep-Indumentaria</h1>
+        <p>Simulador de ventas</p>
+    </header>
+
+    <main>
+
+        <!-- FORMULARIO PARA AGREGAR PRODUCTOS -->
+        <section>
+            <h2>Agregar producto</h2>
+
+            <form id="formulario-producto">
+
+                <label for="nombre-producto">
+                    Nombre del producto:
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre-producto"
+                    placeholder="Ej: Buzo retro"
+                    required
+                >
+
+                <label for="precio-producto">
+                    Precio:
+                </label>
+
+                <input
+                    type="number"
+                    id="precio-producto"
+                    placeholder="Ej: 40000"
+                    min="1"
+                    required
+                >
+
+                <label for="stock-producto">
+                    Stock:
+                </label>
+
+                <input
+                    type="number"
+                    id="stock-producto"
+                    placeholder="Ej: 5"
+                    min="0"
+                    required
+                >
+
+                <button type="submit">
+                    Agregar producto
+                </button>
+
+            </form>
+        </section>
+
+
+        <!-- INVENTARIO DE PRODUCTOS -->
+        <section>
+
+            <h2>Inventario</h2>
+
+            <label for="busqueda-producto">
+                Buscar producto:
+            </label>
+
+            <input
+                type="text"
+                id="busqueda-producto"
+                placeholder="Escribí el nombre del producto..."
+            >
+
+            <!-- MENSAJES DE FEEDBACK -->
+            <p id="mensaje"></p>
+
+            <!-- CONTENEDOR DINÁMICO -->
+            <div id="contenedor-productos"></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
